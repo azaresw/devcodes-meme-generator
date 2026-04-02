@@ -1,0 +1,40 @@
+{
+  "name": "devcodes-meme-generator",
+  "version": "1.0.1",
+  "description": "Turn any image into a meme or generate from 200+ templates. Zero API key required.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "meme",
+    "meme-generator",
+    "image",
+    "discord",
+    "devcodes",
+    "memegen",
+    "reddit"
+  ],
+  "author": "azaresw",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azaresw/devcodes-meme-generator.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "peerDependencies": {
+    "devcodes-http-tool": "^1.0.0"
+  }
+}
