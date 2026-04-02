@@ -1,6 +1,6 @@
 {
   "name": "devcodes-meme-generator",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Turn any image into a meme or generate from 200+ templates. Zero API key required.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
