@@ -134,3 +134,7 @@ client.on('messageCreate', async (message) => {
 ## License
 
 MIT © [azaresw](https://github.com/azaresw)
+
+## Support
+
+Join our Discord for help and updates: [discord.gg/ESh2Dp2xX9](https://discord.gg/ESh2Dp2xX9)
